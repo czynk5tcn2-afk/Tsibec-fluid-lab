@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tsibec-fluid-lab",
+  "compatibility_date": "2026-12-11",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "site"
+  },
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "fluid.tsibec.com", "custom_domain": true }
+  ]
+}

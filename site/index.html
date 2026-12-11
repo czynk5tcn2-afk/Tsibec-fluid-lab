@@ -626,7 +626,6 @@ button,a,summary{-webkit-user-select:none;user-select:none}
       </div>
       <div class="gate-minor">
         <button class="minor-link hidden" id="quickPlay">Skip intro, parry now</button>
-        <a class="minor-link sj" id="shinjukuGateLink" href="shinjuku.html">Shinjuku Arena ›</a>
       </div>
     </div>
     <p class="corner" id="gateCorner">All qi powered by the frog himself</p>
@@ -666,7 +665,6 @@ button,a,summary{-webkit-user-select:none;user-select:none}
     </div>
     <div class="gate-minor">
       <button class="minor-link" id="fullReplay">Replay Full Intro</button>
-      <a class="minor-link sj" id="shinjukuEndLink" href="shinjuku.html">Enter Shinjuku Arena ›</a>
     </div>
   </section>
 
@@ -820,9 +818,6 @@ function applyCampus() {
   text('endingHead', campus.noticeHead);
   text('gateCorner', campus.corner);
   document.title = `Frog-Fu · ${campus.short}`;
-  const sjHref = `shinjuku.html?campus=${campus.id}${CONFIG.preview ? '&preview=1' : ''}`;
-  if ($('shinjukuGateLink')) $('shinjukuGateLink').href = sjHref;
-  if ($('shinjukuEndLink')) $('shinjukuEndLink').href = sjHref;
 }
 
 /* ── Phases & Storage ── */
@@ -2482,7 +2477,6 @@ $('duelExitBtn').addEventListener('click', () => {
 $('start').addEventListener('click', () => start(introSeen ? 'palm' : 'intro'));
 $('quickPlay').addEventListener('click', () => start(introSeen ? 'intro' : 'palm'));
 $('dailyPlay').addEventListener('click', () => start('palm', 1, true, 'daily'));
-$('shinjukuEndLink').addEventListener('click', () => stopCountdown());
 $('replay').addEventListener('click', () => {
   stopCountdown(); showToast('Frog: Fine, one more round!', 1300); start('palm', 1, runKind === 'daily', runKind);
 });

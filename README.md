@@ -2,6 +2,8 @@
 
 An interactive WebGL + Web Audio martial-arts mini-game featuring a frog master and a 2.5D Shinjuku Showdown arena.
 
+Live demo: https://fluid.tsibec.com/ (Palm Clash mode only; the arena runs in local preview).
+
 ## Features
 
 - **Palm Clash Mode (`index.html`)**: Charge inner qi with real-time WebGL golden fluid simulation (`webgl-fluid.js`), counter 6 special palm techniques, earn 8 collectible seals, and take the daily martial exam.
