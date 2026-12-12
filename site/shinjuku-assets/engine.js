@@ -23,7 +23,6 @@
   const easeInCubic = p => p * p * p;
   const easeInOut = p => p < 0.5 ? 4 * p * p * p : 1 - Math.pow(-2 * p + 2, 3) / 2;
   const easeOutExpo = p => p >= 1 ? 1 : 1 - Math.pow(2, -10 * p);
-  const easeOutBack = p => { const c = 1.70158; return 1 + (c + 1) * Math.pow(p - 1, 3) + c * Math.pow(p - 1, 2); };
   const hash = n => { const x = Math.sin(n * 12.9898 + 78.233) * 43758.5453; return x - Math.floor(x); };
   const wobble = x => Math.sin(x) * 0.6 + Math.sin(x * 2.31 + 1.7) * 0.4;
 
@@ -1343,11 +1342,6 @@
     drawWorld(realT);
     drawScreenFx();
     ctx = prev;
-  }
-  function snapScreen() {
-    snapCtx.setTransform(1, 0, 0, 1, 0, 0);
-    snapCtx.globalAlpha = 1; snapCtx.globalCompositeOperation = 'source-over';
-    snapCtx.drawImage(canvas, 0, 0, W, H);
   }
 
   /* ════════════════ Cinematic Helpers ════════════════ */
