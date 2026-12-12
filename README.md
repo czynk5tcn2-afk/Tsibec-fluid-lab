@@ -1,8 +1,12 @@
 # Frog-Fu (Naiwa Kung Fu)
 
+[中文](README.zh-CN.md)
+
 An interactive WebGL + Web Audio martial-arts mini-game featuring a frog master and a 2.5D Shinjuku Showdown arena.
 
-Live demo: https://fluid.tsibec.com/ (Palm Clash mode only; the arena runs in local preview).
+![Frog-Fu: charge qi in the golden fluid, then parry the frog's palms](docs/demo.gif)
+
+**Live demo:** [fluid.tsibec.com](https://fluid.tsibec.com/) (Palm Clash mode only; the arena runs in local preview). Turn the sound on.
 
 ## Features
 
